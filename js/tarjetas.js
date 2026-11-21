@@ -573,7 +573,7 @@ capitulos: '60'
   ingles: 'You Plan To Kill Me With Meng?',
   original: '你打算萌死我吗[快穿]',
   slug: 'Planeas_matarme_con_Meng',
-  tags: 'bl china en-proceso multiples-mundos animales no-humano transmigracion',
+  tags: 'bl china finalizado multiples-mundos animales no-humano transmigracion',
   autor: 'moru-gui',
   link: 'https://drive.google.com/drive/u/4/folders/1tJyZvYH_yluvC8HP_trZx2bg8mcSxjqn',
   capitulos: '346'
@@ -681,7 +681,7 @@ capitulos: '60'
   ingles: 'Cannon Fodder Is King [Quick Transmigration]',
   original: '炮灰为王[快穿]',
   slug: 'La_carne_de_cañón_es_el_rey_[Transmigración_rápida]',
-  tags: 'bl china en-proceso multiples-mundos protagonista-gong protagonista-op sistema transmigracion venganza',
+  tags: 'bl china finalizado multiples-mundos protagonista-gong protagonista-op sistema transmigracion venganza',
   autor: 'jia-zi-hai',
   link: 'https://drive.google.com/drive/u/4/folders/1aOjpnqUUGYQ0rRGcDEtBJa8iqq55s1k6',
   capitulos: '208'
@@ -2517,9 +2517,9 @@ capitulos: '60'
   ingles: 'The Big Landlord',
   original: '大地主',
   slug: 'El_gran_propietario',
-  tags: 'bl china pendiente china-antigua aristocracia matrimonio-arreglado r18 realeza transmigracion',
+  tags: 'bl china finalizado china-antigua aristocracia matrimonio-arreglado r18 realeza transmigracion',
   autor: 'yin-ya',
-  link: 'https://www.novelupdates.com/series/the-big-landlord/',
+  link: 'https://drive.google.com/drive/u/6/folders/1gPq5zIftiW0BmvChETFUEHq6RcX4Er2P',
   capitulos: '435 + 9 extras'
 },
 
