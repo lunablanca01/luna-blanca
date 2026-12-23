@@ -2697,7 +2697,7 @@ capitulos: '60'
   ingles: 'The NPC in the Abusive Novel is Slacking Off [Quick Transmigration]',
   original: '虐主文的NPC消极怠工了 [快穿]',
   slug: 'El_PNJ_de_la_novela_abusiva_se_está_relajando_[Transmigración_rápida]',
-  tags: 'bl china en-proceso multiples-mundos inteligencia-artificial matrimonio multiples-protagonistas no-humano omegaverse protagonista-gong realeza sistema transmigracion zerg',
+  tags: 'bl china finalizado multiples-mundos inteligencia-artificial matrimonio multiples-protagonistas no-humano omegaverse protagonista-gong realeza sistema transmigracion zerg',
   autor: 'Wo-suan-shenme-xiao-binggan',
   link: 'https://drive.google.com/drive/u/4/folders/1fgpUyq6OhXea3G40AJz0s9maYq6d4vmH',
   capitulos: '408'
